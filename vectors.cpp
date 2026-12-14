@@ -27,6 +27,13 @@ int main()
     // vector<int> vec={1,2,3};
     // vector<int> v(5,0);
     // //special loop for vector
+    // reverse using function rbegin and rend
+    vector<int>::iterator it;
+    for (it = vec.begin(); it != vec.end(); it++)
+        cout << *it;                                     // Explicit forward iterator
+    for (auto it = vec.rbegin(); it != vec.rend(); it++) // Reverse using 'auto'
+                                                         // we can use vector<int> :: reverse_iterator it = vec.rbegin();it != vec.rend();i++
+        cout << *it << " ";
     for (int val : vec)
         cout << val << endl;
     // vector<int> vec;
