@@ -57,5 +57,13 @@ int main()
     //     ans^=val;
     // }
     // cout<<ans<<endl;
+    //2D Vector
+    vector<vector<int>> vec21={{1,2,3},{2,4,5,6,12},{4,3,5,4}};
+    for(int i=0;i<vec21.size();i++){
+        for(int j=0;j<vec21[i].size();j++){
+            cout<<vec21[i][j]<<" ";
+        }
+        cout<<endl;
+    }
     return 0;
 }
