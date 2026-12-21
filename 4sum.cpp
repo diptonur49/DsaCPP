@@ -1,7 +1,7 @@
 #include<iostream>
 #include<bits/stdc++.h>
 using namespace std;
-vector<vector<int>> fourSumBest(vector<int>& arr,int target){
+vector<vector<int>> fourSumBest(vector<int>& arr,long long target){
     vector<vector<int>> ans;
     sort(arr.begin(),arr.end());
     int n=arr.size();
@@ -11,7 +11,7 @@ vector<vector<int>> fourSumBest(vector<int>& arr,int target){
             int st=j+1;
             int end=n-1;
             while(st<end){
-                int summ=arr[i]+arr[j]+arr[st]+arr[end];
+                long long summ=(long long)arr[i]+(long long)arr[j]+(long long)arr[st]+(long long)arr[end];
                 if(summ == target){
                     ans.push_back({arr[i],arr[j],arr[st],arr[end]});
                     st++;
